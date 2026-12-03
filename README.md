@@ -1,4 +1,4 @@
-# S.S.S.S. —— arknightS emojiS stickerS iconS
+# S.S.S.S.: arknightS emojiS stickerS iconS
 
 > 海猫小时候很喜欢发表情包，但他的表情包分别存在家里的电脑、手机和学习机上。每次想发表情，都要先回忆自己是在哪台设备上见过它。
 >
@@ -43,7 +43,7 @@ themes.get("emoticon_originium_slug").labelPlate;  // 底条资产与文字颜�
 | `label-plate` | 快捷短语文字底条或图标底板，是同组表情的共同叠加底，不是独立表情 |
 | `composite` | 图标 + 文字底条的预拼合版本（仅 pictogram/originium-slug 两个系列提供） |
 
-常规使用取 `usage.images`（图标）或 `usage.composites`（拼合版）。`label-plate` 可单独查询，但不应当作表情展示。拼合版为参考版式：图标居左、底条居右，文字由使用方按 `themes[].labelPlate.textColor` 与 `usage.desc` 渲染在底条区域。
+常规使用取 `usage.images`（图标）或 `usage.composites`（拼合版）。`label-plate` 可单独查询，但不应当作表情展示。拼合版式与客户端表情条目一致：图标大图压底条右端并向上探出，文字区在底条左部。文字由使用方按 `layout.textArea` 与 `themes[].labelPlate.textColor` 渲染 `usage.desc`；版式坐标见 `layout` 导出（像素坐标，原点左上）。
 
 ## 命名
 
@@ -74,9 +74,9 @@ NOTICE                  版权告知（中英双语，以中文为准）
 
 ## 来源
 
-本包内容冻结自 **2026-12-02 的 PC 游戏客户端（国服）**与 **RICC Webview 公开资源快照**。`manifest` 记录了版本标识、生成时间、数量统计与逐资产内容哈希（SHA-256），用于校验与溯源。
+本包内容来自 **PC 游戏客户端（国服）**与可选的 **RICC WebView 公开资源快照**。`manifest` 记录版本标识、生成时间、数量统计与来源标识。逐资产内容哈希（SHA-256）记录在 `assets.table`，用于校验与溯源。
 
-部分条目的快捷短语文本（`desc`）仅促融共竞场景存在，其余场景为纯表情。10 条 `AUTOCHESS_ROOM` 条目在当前来源中无对应图像资源，其 `images` 为空。
+部分条目的快捷短语文本（`desc`）仅促融共竞场景存在，其余场景为纯表情。未匹配图像的条目保留元信息，其 `images` 为空，数量见 `manifest.counts.unresolved`。
 
 ## 版权
 

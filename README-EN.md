@@ -1,4 +1,4 @@
-# S.S.S.S. —— arknightS emojiS stickerS iconS
+# S.S.S.S.: arknightS emojiS stickerS iconS
 
 > It started with a simple question: where are the emojis?
 >
@@ -8,7 +8,7 @@
 
 An asset pack containing emoji and sticker images from Arknights. Images are grouped by visual series and include Chinese display names, theme information and usage context metadata. The pack provides a runtime API for querying assets by metadata.
 
-A note on terms: in official usage, in-game interactive emojis are called emotes (e.g. Emote Set: Slug Style). This pack covers a broader range — web emojis, stickers and interaction icons — hence the four-way name.
+A note on terms: in official usage, in-game interactive emojis are called emotes (e.g. Emote Set: Slug Style). This pack also covers web emojis, stickers and interaction icons.
 
 ## Usage
 
@@ -37,7 +37,7 @@ themes.get("emoticon_originium_slug").labelPlate;  // plate asset and text color
 
 Type definitions are available in `index.d.ts` (`Asset`, `Usage`, `Theme`, `Series`, `Manifest`).
 
-## Asset Roles
+## Asset roles
 
 | Role | Description |
 | --- | --- |
@@ -49,7 +49,7 @@ For typical use, use `usage.images` for icons or `usage.composites` for combined
 
 A `label-plate` can be queried separately but should not be displayed as an emoji.
 
-Combined images follow a reference layout: the icon is on the left and the plate is on the right. The consumer renders `usage.desc` on the plate using `themes[].labelPlate.textColor`.
+Combined images match the in-game emoji item layout: a large icon overlaps the right end of the plate and extends upward, with the text area on the left part of the plate. The consumer renders `usage.desc` using `layout.textArea` and `themes[].labelPlate.textColor`; see the `layout` export for pixel coordinates (top-left origin).
 
 ## Naming
 
@@ -90,13 +90,13 @@ NOTICE                  Bilingual copyright notice (Chinese version takes preced
 
 ## Source
 
-This pack is based on snapshots of the **PC game client**(Chinese Mainland) and **public RICC WebView resources** from **2026-12-02**.
+This pack is based on the **PC game client (Chinese Mainland)** and optional **public RICC WebView resources**.
 
-The `manifest` records the version identifier, generation time, asset counts and SHA-256 hash of each asset for verification and traceability.
+The `manifest` records the version identifier, generation time, counts and source identifiers. Per-asset SHA-256 hashes are stored in `assets.table` for verification and traceability.
 
 Quick-phrase text (`desc`) is available only for entries in the Rhodes Island Icebreaker Games mode. Entries in other modes contain emojis only.
 
-In the current sources, 10 `AUTOCHESS_ROOM` entries have no matching images. Their `images` objects are empty.
+Entries without matching images retain their metadata and have empty `images` objects. Their count is recorded in `manifest.counts.unresolved`.
 
 ## Copyright
 

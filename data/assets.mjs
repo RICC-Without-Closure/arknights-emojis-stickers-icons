@@ -1721,10 +1721,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      300,
-      80
+      239,
+      140
     ],
-    "sha256": "165fb14daa5841c65a83158c5963fab4e462c103d5ff8e656757243dec5a8adc",
+    "sha256": "5d3cc1c4a779d79644d5abaf32f6d60ca04421ea3966da5db0bacb1e6b8275ab",
     "references": {
       "iconAsset": "pictogram/pic_bye",
       "plateAsset": "pictogram/pic_bg"
@@ -1737,10 +1737,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      300,
-      80
+      239,
+      140
     ],
-    "sha256": "495ab43959b2c307b76db3c9114034b9eaae7176b334f223a1eeee761ac6f7b1",
+    "sha256": "a4af79d3a8055de979e8dbef86fc816cc03302d7900ea62f64cce97ca6eaeee5",
     "references": {
       "iconAsset": "pictogram/pic_coming",
       "plateAsset": "pictogram/pic_bg"
@@ -1753,10 +1753,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      288,
-      80
+      239,
+      140
     ],
-    "sha256": "8d5054b4eaa918906f5730bbcd794ecb318ca97de5b4c4ae2250c74c8e94205b",
+    "sha256": "4ff44ec0f25b0c52d973a1068c9a8aa5c0afd9e8c9370f3774df2202cf6d1246",
     "references": {
       "iconAsset": "pictogram/pic_distrust",
       "plateAsset": "pictogram/pic_bg"
@@ -1769,10 +1769,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      296,
-      80
+      239,
+      140
     ],
-    "sha256": "895ae086fa0a6cc375da4d75c9fb6855f1c312b24753cfc2ab9c41d68f3e37a1",
+    "sha256": "30f61da085550484168f26e238a8992aac8d98287067b56f7f85e1b7ee5e1d4b",
     "references": {
       "iconAsset": "pictogram/pic_exchange",
       "plateAsset": "pictogram/pic_bg"
@@ -1785,10 +1785,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      309,
-      80
+      239,
+      140
     ],
-    "sha256": "032839a3e6845719d5ae4d8168304dbda2c5c470d68059ed0a18f29c932f81c1",
+    "sha256": "1164a5b55aacf67d433be8a18914be19f402f2549882410f7b4f7b8430fb1245",
     "references": {
       "iconAsset": "pictogram/pic_hello",
       "plateAsset": "pictogram/pic_bg"
@@ -1801,10 +1801,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      302,
-      80
+      239,
+      140
     ],
-    "sha256": "01a7c495b230ce8596a999beb80f25a5a4d7da9c7519cf0529b77422466e8234",
+    "sha256": "dba5bf5b9298b1781cda4a60912c1628f4463c9148cce84b6ebf301f006f2ac3",
     "references": {
       "iconAsset": "pictogram/pic_hurry",
       "plateAsset": "pictogram/pic_bg"
@@ -1817,10 +1817,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      286,
-      80
+      239,
+      140
     ],
-    "sha256": "bfff3628a69699e4c51f74ed6b5a4740f7cd250ae8357d1dc221cf9e1d1b7cd1",
+    "sha256": "828dee907d8d76662753544f1f29f7d8e6e37eef1c0c689adc88f755450c427a",
     "references": {
       "iconAsset": "pictogram/pic_mefirst",
       "plateAsset": "pictogram/pic_bg"
@@ -1833,10 +1833,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      301,
-      80
+      239,
+      140
     ],
-    "sha256": "4ece1032ec3019ca7b003cdec50611162e7775bec30b8654ddd81e2566e99b37",
+    "sha256": "251db4c9d09a67d7df86cfebfef78e2f46a6a9f43cd9783f061b7c80709345a8",
     "references": {
       "iconAsset": "pictogram/pic_nice_work",
       "plateAsset": "pictogram/pic_bg"
@@ -1849,10 +1849,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      296,
-      80
+      239,
+      140
     ],
-    "sha256": "87e25a2062e72a8f7a0c308be217d10551d18d609bbd1cb673f806b53ee3a1c4",
+    "sha256": "b9d21f803db00b5d52773c9ce8fcbde29c7596ce1f529541864b19eaedc5da9d",
     "references": {
       "iconAsset": "pictogram/pic_nice_work_battle",
       "plateAsset": "pictogram/pic_bg"
@@ -1865,10 +1865,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      293,
-      80
+      239,
+      140
     ],
-    "sha256": "a6ab224952f99249920d39fbebc6c645b195e6f293f76591254f459bc04924a2",
+    "sha256": "77aa5e8ca9e20cc0d195f30f1a442d3b4d222570893c9af03b1ad95d01d54064",
     "references": {
       "iconAsset": "pictogram/pic_sorry",
       "plateAsset": "pictogram/pic_bg"
@@ -1881,10 +1881,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      296,
-      80
+      239,
+      140
     ],
-    "sha256": "2694785bd1c86a6308d914be0ef7a2912bfde40bb548754a7afd9af3e4802ea6",
+    "sha256": "08089cb6e3177442c0cd131c2605577d63695f57e18e1d36a5d20a5853f1c253",
     "references": {
       "iconAsset": "pictogram/pic_sorry_battle",
       "plateAsset": "pictogram/pic_bg"
@@ -1897,10 +1897,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      308,
-      80
+      239,
+      140
     ],
-    "sha256": "25b1d47f3eff3e6bbb9a350b9c199ef693dfca77fa5624f380ea40682b3043cc",
+    "sha256": "5633bba5a970a97e3ef15e3c0cfc03af77bb85d5caacc1a952bf99ad3d30058d",
     "references": {
       "iconAsset": "pictogram/pic_thanks",
       "plateAsset": "pictogram/pic_bg"
@@ -1913,10 +1913,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      296,
-      80
+      239,
+      140
     ],
-    "sha256": "25a451bdfeb2162b3a01b33816326570e9aa136dff0c3bb6fd66fbf4dd34aa5a",
+    "sha256": "3e7c1b05a39629a05a35a709161c7e63e19e976d24299a2c2cea608233eb9e27",
     "references": {
       "iconAsset": "pictogram/pic_thanks_battle",
       "plateAsset": "pictogram/pic_bg"
@@ -1929,10 +1929,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      305,
-      80
+      239,
+      140
     ],
-    "sha256": "fa4f5b629697100333256ea41b734f8cfc69f32d30301d37944183b932a05d05",
+    "sha256": "4a3db7f732554a362785737b7e1228aecf86de1b3c8dd03a9f54a5bec9088f13",
     "references": {
       "iconAsset": "pictogram/pic_ufirst",
       "plateAsset": "pictogram/pic_bg"
@@ -1945,10 +1945,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      299,
-      80
+      239,
+      140
     ],
-    "sha256": "412fea115284085f1c5e2861ab25da0bb4d83ddd54357b4c77c7afc852299a64",
+    "sha256": "d2fc3d8bf12de30f5c104ab178fab76cf9365c57c378f061de235d28ea7eb032",
     "references": {
       "iconAsset": "pictogram/pic_very_soon",
       "plateAsset": "pictogram/pic_bg"
@@ -1961,10 +1961,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      326,
-      80
+      239,
+      140
     ],
-    "sha256": "bf7cd81d5853451cdb0ab0193651827c4abd9e48747bde41280918be5f8b4d9f",
+    "sha256": "c8059e8f4abb60fc7b1bcca6c21d53f64a43708f1164dd09034f5f59888cd4af",
     "references": {
       "iconAsset": "originium-slug/pic_bye",
       "plateAsset": "originium-slug/pic_bg"
@@ -1977,10 +1977,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      326,
-      80
+      239,
+      140
     ],
-    "sha256": "dccbac9985959345fa6c13bdcc90b0f08e08b13594099b0de7c1205c9e227d79",
+    "sha256": "61c15c6e745f5f33f0c876518a1e81a687fd2ed84e79712788361800c98f933c",
     "references": {
       "iconAsset": "originium-slug/pic_bye_battle",
       "plateAsset": "originium-slug/pic_bg"
@@ -1993,10 +1993,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      288,
-      80
+      239,
+      140
     ],
-    "sha256": "391c06669b0536ed4bab8a68bea70c745413c21060f7b533eead8327ca356748",
+    "sha256": "d0882dcc07a8d52cc53f6963559ae92816fe71c1c3d998e328ec9cf9459c6bc5",
     "references": {
       "iconAsset": "originium-slug/pic_coming",
       "plateAsset": "originium-slug/pic_bg"
@@ -2009,10 +2009,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      300,
-      80
+      239,
+      140
     ],
-    "sha256": "8ab1085dd1f51d6db033c6b8030afcf3f59d59638d4dfcd68df4083fb63507c6",
+    "sha256": "c0b62e09530fe1342e3408e60f16fb5b5f917da3ee18d644095e649640bdf154",
     "references": {
       "iconAsset": "originium-slug/pic_distrust",
       "plateAsset": "originium-slug/pic_bg"
@@ -2025,10 +2025,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      300,
-      80
+      239,
+      140
     ],
-    "sha256": "979cd7988c11485bf5e4e0518a47c618677c3112c4296295bf1029f8f680e4f0",
+    "sha256": "d9826af5211ba9db9c7ecd9bb9b9f08f15701a693df653b73dc66e4a3346dd4d",
     "references": {
       "iconAsset": "originium-slug/pic_distrust_battle",
       "plateAsset": "originium-slug/pic_bg"
@@ -2041,10 +2041,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      347,
-      80
+      239,
+      140
     ],
-    "sha256": "5bd17d75e502add99d97b5c3a9b64b97cd80ae334c13366be7a9f67c931ac14d",
+    "sha256": "672e656e5280a69c9af194fbe377d014c9df166736a89d6bfe71374984913852",
     "references": {
       "iconAsset": "originium-slug/pic_exchange",
       "plateAsset": "originium-slug/pic_bg"
@@ -2057,10 +2057,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      313,
-      80
+      239,
+      140
     ],
-    "sha256": "8ca8cf873f9cd0b3123e9e75b670ac75337597ec3766d0395057f58d6406fd64",
+    "sha256": "083b6a198c02b5e477a635996bbf631b7547464432ddebfc6b649e15e5f54ab1",
     "references": {
       "iconAsset": "originium-slug/pic_hello",
       "plateAsset": "originium-slug/pic_bg"
@@ -2073,10 +2073,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      320,
-      80
+      239,
+      140
     ],
-    "sha256": "3e58c65c189729a4989038dcea661429846a59411bd2b14106cf3efb6da7b7ac",
+    "sha256": "afcf36970edbf429ec99a770486ecb9cb5fcf5fc37080e97b8a0c67f74750fb5",
     "references": {
       "iconAsset": "originium-slug/pic_hurry",
       "plateAsset": "originium-slug/pic_bg"
@@ -2089,10 +2089,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      312,
-      80
+      239,
+      140
     ],
-    "sha256": "33e5963314b73212f9044d7830c11d8527e1e992f91c36832cf448f123007fb8",
+    "sha256": "aff86c460cae227b568706e6669a86105263b6ab2bea14a4dbc24fc1008c28c4",
     "references": {
       "iconAsset": "originium-slug/pic_mefirst",
       "plateAsset": "originium-slug/pic_bg"
@@ -2105,10 +2105,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      306,
-      80
+      239,
+      140
     ],
-    "sha256": "5cdc334172646b005999f15d6dd881ce72c22eb0de10f63b228042067304c930",
+    "sha256": "51398bc8c478d41f7f9e7cde005c4f2badeb3857529cfc2ea0c1ee15d2ff2bdb",
     "references": {
       "iconAsset": "originium-slug/pic_nice_work",
       "plateAsset": "originium-slug/pic_bg"
@@ -2121,10 +2121,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      306,
-      80
+      239,
+      140
     ],
-    "sha256": "f88a80f521e7084cb8d1aa2eaa8d829c468a3b826392fdc369756c043d9bad16",
+    "sha256": "3c8f92e93d4205528d944f204f3cb31ee444ebbe0b9c66e70cb16591d394da08",
     "references": {
       "iconAsset": "originium-slug/pic_nice_work_battle",
       "plateAsset": "originium-slug/pic_bg"
@@ -2137,10 +2137,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      323,
-      80
+      239,
+      140
     ],
-    "sha256": "367e201cd79c084ba51b22d7144acc835db660dcd8d4101813f25547f5ce6fb2",
+    "sha256": "1541c4f51b8d289b989e4a3c026f8520f01bee5e163a628a29024f09b836a389",
     "references": {
       "iconAsset": "originium-slug/pic_sorry",
       "plateAsset": "originium-slug/pic_bg"
@@ -2153,10 +2153,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      323,
-      80
+      239,
+      140
     ],
-    "sha256": "2e3a2a2ba39258e1955b10e889cebfd9914e4c6ae237570f064222271afdb5ef",
+    "sha256": "d433a0e6e067354f1355aed22c04ef8bec7531949fa8be1f0f87c243d1a7d818",
     "references": {
       "iconAsset": "originium-slug/pic_sorry_battle",
       "plateAsset": "originium-slug/pic_bg"
@@ -2169,10 +2169,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      309,
-      80
+      239,
+      140
     ],
-    "sha256": "377688c3dcb3485056dcbf4af5145f9e251cd731262eb01144a4bce9d6301f40",
+    "sha256": "d4c63b9c410b4ae5034cb2a08303311427fc2deca27dd63e810c1b8fe2813246",
     "references": {
       "iconAsset": "originium-slug/pic_thanks",
       "plateAsset": "originium-slug/pic_bg"
@@ -2185,10 +2185,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      309,
-      80
+      239,
+      140
     ],
-    "sha256": "ab04fb789e92ea603bf5883f7dff10736d449ddaa8b7ec745143bec4672fdfad",
+    "sha256": "41b5a29c99d3cede5dafa3acc94d2ab991e54c8f722acb8042cf880965aa3c78",
     "references": {
       "iconAsset": "originium-slug/pic_thanks_battle",
       "plateAsset": "originium-slug/pic_bg"
@@ -2201,10 +2201,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      331,
-      80
+      239,
+      140
     ],
-    "sha256": "f27a2408f44b92b2a722be7bc691e4fb2e103b83bf9b05b6f7f2e3d05b0cbd2d",
+    "sha256": "939c5ff787002ed8055f9450a26e997daf7608efadcbba79bbcc688cd0aba8d6",
     "references": {
       "iconAsset": "originium-slug/pic_ufirst",
       "plateAsset": "originium-slug/pic_bg"
@@ -2217,10 +2217,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      316,
-      80
+      239,
+      140
     ],
-    "sha256": "7d697bfda705f41e13d48b2efc934a2c625d11a5741f8f2c863dda74ab9e6bdc",
+    "sha256": "b077fbcbffd8a98d044843a496414592b2d81edbd72f843f9465356cd30d262b",
     "references": {
       "iconAsset": "originium-slug/pic_very_soon",
       "plateAsset": "originium-slug/pic_bg"
@@ -2233,10 +2233,10 @@ export default {
     "origin": "client",
     "role": "composite",
     "size": [
-      316,
-      80
+      239,
+      140
     ],
-    "sha256": "a80d378d4a49acd262f0e0395d707c19b2137daf398457888fec3e7a3a0b5347",
+    "sha256": "582dab3c4f8bac77206602af7369da3e9920c6d64f8a4cf10d159fc736ffcf04",
     "references": {
       "iconAsset": "originium-slug/pic_very_soon_battle",
       "plateAsset": "originium-slug/pic_bg"

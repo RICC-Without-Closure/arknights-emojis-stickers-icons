@@ -138,3 +138,22 @@ export const series: {
   list(): Series[];
   table: Record<string, unknown>;
 };
+
+/** 拼合版式数据（像素坐标，原点左上）。 */
+export interface CompositeLayout {
+  coordinateSystem: "px-top-left";
+  source: string;
+  /** 拼合画布尺寸 [宽, 高]。 */
+  compositeSize: [number, number];
+  iconArea: { topLeft: [number, number]; size: [number, number] };
+  plateArea: { topLeft: [number, number]; size: [number, number] };
+  textArea: {
+    center: [number, number];
+    size: [number, number] | null;
+    /** 客户端使用的字体名。 */
+    font?: string;
+  };
+}
+
+/** 拼合版式（像素坐标，原点左上）。 */
+export const layout: CompositeLayout;

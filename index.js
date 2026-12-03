@@ -3,9 +3,17 @@ import seriesData from "./data/series.mjs";
 import assetsData from "./data/assets.mjs";
 import usagesData from "./data/usages.mjs";
 import themesData from "./data/themes.mjs";
+import layoutData from "./data/layout.mjs";
 
 /** 包版本与来源校验信息。 */
 export const manifest = manifestData;
+
+/**
+ * 拼合版式（像素坐标，原点左上）。逆向自客户端表情条目 prefab：
+ * 图标大图压底条右端并向上探出，文字区在底条左部。
+ * 消费方按 textArea.center/size 与 themes[].labelPlate.textColor 渲染 desc。
+ */
+export const layout = layoutData;
 
 /** @param {string} value */
 function normalizeLookup(value) {
