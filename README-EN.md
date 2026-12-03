@@ -91,7 +91,7 @@ NOTICE                  Bilingual copyright notice (Chinese version takes preced
 
 ## Source
 
-This pack is based on the **PC game client (Chinese Mainland)** and optional **public RICC WebView resources**.
+This pack is based on the **PC game client (Chinese Mainland)** and **public RICC WebView resources**.
 
 The `manifest` records the version identifier, generation time, counts and source identifiers. Per-asset SHA-256 hashes are stored in `assets.table` for verification and traceability.
 

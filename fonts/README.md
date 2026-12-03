@@ -8,7 +8,7 @@
 
 按 OFL 1.1 对保留字体名（Reserved Font Name "Source"）的要求，修改版不得沿用原名称，本子集字体的内嵌名称已改为 "RICC Emoji Phrase Sans"。除字符集裁剪与名称改写外，字形轮廓未作修改。
 
-字体版权 2014-2025 Adobe（http://www.adobe.com/）及相应权利人所有。本字体文件的授权范围以 `fonts/OFL.txt` 为准，与本包 NOTICE 中游戏美术资源的权利声明相互独立。
+字体版权声明（随字体文件保留）：© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. 本字体文件的授权范围以 `fonts/OFL.txt` 为准，与本包 NOTICE 中游戏美术资源的权利声明相互独立。
 
 ## English
 
@@ -18,4 +18,4 @@ This font is a subset of **Source Han Sans CN Heavy**, covering only the charact
 
 As required by OFL 1.1 for the Reserved Font Name "Source", modified versions must not use the original name, so the embedded font family name has been changed to "RICC Emoji Phrase Sans". No glyph outlines were modified beyond subsetting and renaming.
 
-The font software is copyright 2014-2025 Adobe and the respective rights holders. It is licensed under `fonts/OFL.txt`, independently from the game artwork notices in this package.
+The copyright notice retained in the font file reads: © 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. The font software is licensed under `fonts/OFL.txt`, independently from the game artwork notices in this package.
