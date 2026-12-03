@@ -1,0 +1,20 @@
+{
+  "name": "@ricc-wc/arknights-emojis-stickers-icons",
+  "version": "0.2.0",
+  "description": "明日方舟表情、贴纸与图标资源包：游戏内互动表情、快捷短语与频道表情的图像资产合集，提供系列与主题索引、中文通称查询、拼合短语资产及运行时 API。",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./data/*": "./data/*",
+    "./images/*": "./images/*"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "NOTICE",
+    "data",
+    "images"
+  ],
+  "sideEffects": false
+}
