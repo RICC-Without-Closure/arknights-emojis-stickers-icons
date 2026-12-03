@@ -85,6 +85,7 @@ index.js / index.d.ts   Runtime query API and types
 data/*.mjs              Normalized data (manifest/series/assets/usages/themes)
 images/<series>/        Image assets
 images/composite/       Pre-combined images
+fonts/                  Embedded font subset, OFL license and font notice
 NOTICE                  Bilingual copyright notice (Chinese version takes precedence)
 ```
 
@@ -97,6 +98,10 @@ The `manifest` records the version identifier, generation time, counts and sourc
 Quick-phrase text (`desc`) is available only for entries in the Rhodes Island Icebreaker Games mode. Entries in other modes contain emojis only.
 
 Entries without matching images retain their metadata and have empty `images` objects. Their count is recorded in `manifest.counts.unresolved`.
+
+## Font
+
+`fonts/RICC-Emoji-Phrase-Sans.otf` is an embedded font subset for quick-phrase text, sliced from Source Han Sans CN Heavy (SIL OFL 1.1). It covers only the characters used by the phrases plus basic ASCII. Register it under `layout.textArea.fontFamily` to render `desc` text; see `fonts/README.md` and `fonts/OFL.txt` for licensing.
 
 ## Copyright
 

@@ -69,6 +69,7 @@ index.js / index.d.ts   运行时查询接口与类型
 data/*.mjs              归化数据（manifest/series/assets/usages/themes）
 images/<series>/        图像资产
 images/composite/       预拼合图像
+fonts/                  内嵌字体子集、OFL 许可证与字体说明
 NOTICE                  版权告知（中英双语，以中文为准）
 ```
 
@@ -77,6 +78,10 @@ NOTICE                  版权告知（中英双语，以中文为准）
 本包内容来自 **PC 游戏客户端（国服）**与可选的 **RICC WebView 公开资源快照**。`manifest` 记录版本标识、生成时间、数量统计与来源标识。逐资产内容哈希（SHA-256）记录在 `assets.table`，用于校验与溯源。
 
 部分条目的快捷短语文本（`desc`）仅促融共竞场景存在，其余场景为纯表情。未匹配图像的条目保留元信息，其 `images` 为空，数量见 `manifest.counts.unresolved`。
+
+## 字体
+
+`fonts/RICC-Emoji-Phrase-Sans.otf` 是内嵌的快捷短语字体子集，切片自思源黑体 CN Heavy（SIL OFL 1.1 授权），仅收录短语实际用字与 ASCII 基本字符集。按 `layout.textArea.fontFamily` 注册后即可渲染 `desc` 文字；授权与衍生说明见 `fonts/README.md` 与 `fonts/OFL.txt`。
 
 ## 版权
 

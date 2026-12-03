@@ -152,6 +152,10 @@ export interface CompositeLayout {
     size: [number, number] | null;
     /** 客户端使用的字体名。 */
     font?: string;
+    /** 包内子集字体文件路径（思源黑体切片，OFL 授权）。 */
+    fontFile?: string;
+    /** 子集字体的内嵌字族名，@font-face / registerFont 后用此名引用。 */
+    fontFamily?: string;
   };
 }
 

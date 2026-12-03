@@ -34,6 +34,8 @@ export default {
       102.33,
       30.0
     ],
-    "font": "SourceHanSansCN-Heavy"
+    "font": "SourceHanSansCN-Heavy",
+    "fontFile": "fonts/RICC-Emoji-Phrase-Sans.otf",
+    "fontFamily": "RICC Emoji Phrase Sans"
   }
 };
